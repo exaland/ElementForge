@@ -1,9 +1,13 @@
-Template for the Read the Docs tutorial
-=======================================
+ElementForge
+============
 
-This GitHub template includes fictional Python library
-with some basic Sphinx docs.
+ElementForge is a native 3D effect for Adobe After Effects on Apple Silicon Macs.
+The English user guide is in `docs/source/index.md <docs/source/index.md>`_.
 
-Read the tutorial here:
+Build the documentation locally with Python 3.13::
 
-https://docs.readthedocs.io/en/stable/tutorial/
+    python3.13 -m venv .venv
+    .venv/bin/python -m pip install -r docs/requirements.txt
+    .venv/bin/python -m sphinx -W -b html docs/source docs/_build/html
+
+Open `docs/_build/html/index.html` to preview the guide.
